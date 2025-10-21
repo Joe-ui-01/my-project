@@ -1,0 +1,264 @@
+2025-10-21 00:57:35 [main] INFO  com.ecommerce.admin.EcommerceAdminApplication - Starting EcommerceAdminApplication using Java 17.0.16 on DESKTOP-EQ32HBJ with PID 35316 (E:\Idea-project\start-ecommerce\ecommerce-admin\target\classes started by qioyng in E:\Idea-project\start-ecommerce)
+2025-10-21 00:57:35 [main] DEBUG com.ecommerce.admin.EcommerceAdminApplication - Running with Spring Boot v2.7.18, Spring v5.3.31
+2025-10-21 00:57:35 [main] INFO  com.ecommerce.admin.EcommerceAdminApplication - No active profile set, falling back to 1 default profile: "default"
+2025-10-21 00:57:36 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8081 (http)
+2025-10-21 00:57:36 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-10-21 00:57:36 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.83]
+2025-10-21 00:57:36 [main] INFO  o.a.c.c.ContainerBase.[Tomcat].[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2025-10-21 00:57:36 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1278 ms
+2025-10-21 00:57:36 [main] INFO  c.a.d.s.b.a.DruidDataSourceAutoConfigure - Init DruidDataSource
+2025-10-21 00:57:37 [main] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2025-10-21 00:57:37 [main] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerAdapter - ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2025-10-21 00:57:38 [main] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - 18 mappings in 'requestMappingHandlerMapping'
+2025-10-21 00:57:38 [main] DEBUG o.s.web.servlet.handler.SimpleUrlHandlerMapping - Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
+2025-10-21 00:57:38 [main] DEBUG o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - ControllerAdvice beans: 0 @ExceptionHandler, 1 ResponseBodyAdvice
+2025-10-21 00:57:38 [main] WARN  o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'; nested exception is org.springframework.boot.web.server.PortInUseException: Port 8081 is already in use
+2025-10-21 00:57:38 [main] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2025-10-21 00:57:38 [main] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2025-10-21 00:57:38 [main] INFO  org.apache.catalina.core.StandardService - Stopping service [Tomcat]
+2025-10-21 00:57:38 [main] INFO  o.s.b.a.l.ConditionEvaluationReportLoggingListener - 
+
+Error starting ApplicationContext. To display the conditions report re-run your application with 'debug' enabled.
+2025-10-21 00:57:38 [main] ERROR o.s.b.diagnostics.LoggingFailureAnalysisReporter - 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 8081 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 8081 or configure this application to listen on another port.
+
+2025-10-21 01:00:27 [main] INFO  com.ecommerce.admin.EcommerceAdminApplication - Starting EcommerceAdminApplication using Java 17.0.16 on DESKTOP-EQ32HBJ with PID 37788 (E:\Idea-project\start-ecommerce\ecommerce-admin\target\classes started by qioyng in E:\Idea-project\start-ecommerce)
+2025-10-21 01:00:27 [main] DEBUG com.ecommerce.admin.EcommerceAdminApplication - Running with Spring Boot v2.7.18, Spring v5.3.31
+2025-10-21 01:00:27 [main] INFO  com.ecommerce.admin.EcommerceAdminApplication - No active profile set, falling back to 1 default profile: "default"
+2025-10-21 01:00:28 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8081 (http)
+2025-10-21 01:00:28 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-10-21 01:00:28 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.83]
+2025-10-21 01:00:28 [main] INFO  o.a.c.c.ContainerBase.[Tomcat].[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2025-10-21 01:00:28 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 787 ms
+2025-10-21 01:00:28 [main] INFO  c.a.d.s.b.a.DruidDataSourceAutoConfigure - Init DruidDataSource
+2025-10-21 01:00:28 [main] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2025-10-21 01:00:29 [main] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerAdapter - ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2025-10-21 01:00:29 [main] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - 18 mappings in 'requestMappingHandlerMapping'
+2025-10-21 01:00:29 [main] DEBUG o.s.web.servlet.handler.SimpleUrlHandlerMapping - Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
+2025-10-21 01:00:29 [main] DEBUG o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - ControllerAdvice beans: 0 @ExceptionHandler, 1 ResponseBodyAdvice
+2025-10-21 01:00:29 [main] WARN  o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'; nested exception is org.springframework.boot.web.server.PortInUseException: Port 8081 is already in use
+2025-10-21 01:00:29 [main] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2025-10-21 01:00:29 [main] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2025-10-21 01:00:29 [main] INFO  org.apache.catalina.core.StandardService - Stopping service [Tomcat]
+2025-10-21 01:00:29 [main] INFO  o.s.b.a.l.ConditionEvaluationReportLoggingListener - 
+
+Error starting ApplicationContext. To display the conditions report re-run your application with 'debug' enabled.
+2025-10-21 01:00:29 [main] ERROR o.s.b.diagnostics.LoggingFailureAnalysisReporter - 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 8081 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 8081 or configure this application to listen on another port.
+
+2025-10-21 01:01:32 [main] INFO  com.ecommerce.admin.EcommerceAdminApplication - Starting EcommerceAdminApplication using Java 17.0.16 on DESKTOP-EQ32HBJ with PID 32220 (E:\Idea-project\start-ecommerce\ecommerce-admin\target\classes started by qioyng in E:\Idea-project\start-ecommerce)
+2025-10-21 01:01:32 [main] DEBUG com.ecommerce.admin.EcommerceAdminApplication - Running with Spring Boot v2.7.18, Spring v5.3.31
+2025-10-21 01:01:32 [main] INFO  com.ecommerce.admin.EcommerceAdminApplication - No active profile set, falling back to 1 default profile: "default"
+2025-10-21 01:01:33 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2025-10-21 01:01:33 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-10-21 01:01:33 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.83]
+2025-10-21 01:01:33 [main] INFO  o.a.c.c.ContainerBase.[Tomcat].[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2025-10-21 01:01:33 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 647 ms
+2025-10-21 01:01:33 [main] INFO  c.a.d.s.b.a.DruidDataSourceAutoConfigure - Init DruidDataSource
+2025-10-21 01:01:33 [main] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2025-10-21 01:01:34 [main] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerAdapter - ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2025-10-21 01:01:34 [main] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - 18 mappings in 'requestMappingHandlerMapping'
+2025-10-21 01:01:34 [main] DEBUG o.s.web.servlet.handler.SimpleUrlHandlerMapping - Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
+2025-10-21 01:01:34 [main] DEBUG o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - ControllerAdvice beans: 0 @ExceptionHandler, 1 ResponseBodyAdvice
+2025-10-21 01:01:34 [main] WARN  o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'; nested exception is org.springframework.boot.web.server.PortInUseException: Port 8080 is already in use
+2025-10-21 01:01:34 [main] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2025-10-21 01:01:34 [main] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2025-10-21 01:01:34 [main] INFO  org.apache.catalina.core.StandardService - Stopping service [Tomcat]
+2025-10-21 01:01:34 [main] INFO  o.s.b.a.l.ConditionEvaluationReportLoggingListener - 
+
+Error starting ApplicationContext. To display the conditions report re-run your application with 'debug' enabled.
+2025-10-21 01:01:34 [main] ERROR o.s.b.diagnostics.LoggingFailureAnalysisReporter - 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 8080 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 8080 or configure this application to listen on another port.
+
+2025-10-21 01:01:48 [main] INFO  com.ecommerce.admin.EcommerceAdminApplication - Starting EcommerceAdminApplication using Java 17.0.16 on DESKTOP-EQ32HBJ with PID 29212 (E:\Idea-project\start-ecommerce\ecommerce-admin\target\classes started by qioyng in E:\Idea-project\start-ecommerce)
+2025-10-21 01:01:48 [main] DEBUG com.ecommerce.admin.EcommerceAdminApplication - Running with Spring Boot v2.7.18, Spring v5.3.31
+2025-10-21 01:01:48 [main] INFO  com.ecommerce.admin.EcommerceAdminApplication - No active profile set, falling back to 1 default profile: "default"
+2025-10-21 01:01:48 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8090 (http)
+2025-10-21 01:01:48 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-10-21 01:01:48 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.83]
+2025-10-21 01:01:48 [main] INFO  o.a.c.c.ContainerBase.[Tomcat].[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2025-10-21 01:01:48 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 733 ms
+2025-10-21 01:01:48 [main] INFO  c.a.d.s.b.a.DruidDataSourceAutoConfigure - Init DruidDataSource
+2025-10-21 01:01:49 [main] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2025-10-21 01:01:49 [main] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerAdapter - ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2025-10-21 01:01:49 [main] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - 18 mappings in 'requestMappingHandlerMapping'
+2025-10-21 01:01:49 [main] DEBUG o.s.web.servlet.handler.SimpleUrlHandlerMapping - Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
+2025-10-21 01:01:49 [main] DEBUG o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - ControllerAdvice beans: 0 @ExceptionHandler, 1 ResponseBodyAdvice
+2025-10-21 01:01:49 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8090 (http) with context path '/api'
+2025-10-21 01:01:49 [main] INFO  com.ecommerce.admin.EcommerceAdminApplication - Started EcommerceAdminApplication in 1.82 seconds (JVM running for 2.154)
+2025-10-21 08:27:09 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2025-10-21 08:27:09 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2025-10-21 09:09:45 [main] INFO  com.ecommerce.admin.EcommerceAdminApplication - Starting EcommerceAdminApplication using Java 17.0.16 on DESKTOP-EQ32HBJ with PID 13756 (E:\Idea-project\start-ecommerce\ecommerce-admin\target\classes started by qioyng in E:\Idea-project\start-ecommerce)
+2025-10-21 09:09:45 [main] DEBUG com.ecommerce.admin.EcommerceAdminApplication - Running with Spring Boot v2.7.18, Spring v5.3.31
+2025-10-21 09:09:45 [main] INFO  com.ecommerce.admin.EcommerceAdminApplication - No active profile set, falling back to 1 default profile: "default"
+2025-10-21 09:09:45 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8090 (http)
+2025-10-21 09:09:45 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-10-21 09:09:45 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.83]
+2025-10-21 09:09:45 [main] INFO  o.a.c.c.ContainerBase.[Tomcat].[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2025-10-21 09:09:45 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 803 ms
+2025-10-21 09:09:46 [main] INFO  c.a.d.s.b.a.DruidDataSourceAutoConfigure - Init DruidDataSource
+2025-10-21 09:09:46 [main] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2025-10-21 09:09:46 [main] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerAdapter - ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2025-10-21 09:09:46 [main] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - 18 mappings in 'requestMappingHandlerMapping'
+2025-10-21 09:09:46 [main] DEBUG o.s.web.servlet.handler.SimpleUrlHandlerMapping - Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
+2025-10-21 09:09:46 [main] DEBUG o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - ControllerAdvice beans: 0 @ExceptionHandler, 1 ResponseBodyAdvice
+2025-10-21 09:09:46 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8090 (http) with context path '/api'
+2025-10-21 09:09:46 [main] INFO  com.ecommerce.admin.EcommerceAdminApplication - Started EcommerceAdminApplication in 2.235 seconds (JVM running for 9.316)
+2025-10-21 09:22:14 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2025-10-21 09:22:14 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2025-10-21 09:22:17 [main] INFO  com.ecommerce.admin.EcommerceAdminApplication - Starting EcommerceAdminApplication using Java 17.0.16 on DESKTOP-EQ32HBJ with PID 8712 (E:\Idea-project\start-ecommerce\ecommerce-admin\target\classes started by qioyng in E:\Idea-project\start-ecommerce)
+2025-10-21 09:22:17 [main] DEBUG com.ecommerce.admin.EcommerceAdminApplication - Running with Spring Boot v2.7.18, Spring v5.3.31
+2025-10-21 09:22:17 [main] INFO  com.ecommerce.admin.EcommerceAdminApplication - No active profile set, falling back to 1 default profile: "default"
+2025-10-21 09:22:17 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8081 (http)
+2025-10-21 09:22:17 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-10-21 09:22:17 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.83]
+2025-10-21 09:22:17 [main] INFO  o.a.c.c.ContainerBase.[Tomcat].[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2025-10-21 09:22:17 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 685 ms
+2025-10-21 09:22:17 [main] INFO  c.a.d.s.b.a.DruidDataSourceAutoConfigure - Init DruidDataSource
+2025-10-21 09:22:18 [main] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2025-10-21 09:22:18 [main] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerAdapter - ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2025-10-21 09:22:18 [main] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - 18 mappings in 'requestMappingHandlerMapping'
+2025-10-21 09:22:18 [main] DEBUG o.s.web.servlet.handler.SimpleUrlHandlerMapping - Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
+2025-10-21 09:22:18 [main] DEBUG o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - ControllerAdvice beans: 0 @ExceptionHandler, 1 ResponseBodyAdvice
+2025-10-21 09:22:18 [main] WARN  o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'; nested exception is org.springframework.boot.web.server.PortInUseException: Port 8081 is already in use
+2025-10-21 09:22:18 [main] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2025-10-21 09:22:18 [main] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2025-10-21 09:22:18 [main] INFO  org.apache.catalina.core.StandardService - Stopping service [Tomcat]
+2025-10-21 09:22:18 [main] INFO  o.s.b.a.l.ConditionEvaluationReportLoggingListener - 
+
+Error starting ApplicationContext. To display the conditions report re-run your application with 'debug' enabled.
+2025-10-21 09:22:18 [main] ERROR o.s.b.diagnostics.LoggingFailureAnalysisReporter - 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 8081 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 8081 or configure this application to listen on another port.
+
+2025-10-21 09:23:38 [main] INFO  com.ecommerce.admin.EcommerceAdminApplication - Starting EcommerceAdminApplication using Java 17.0.16 on DESKTOP-EQ32HBJ with PID 33340 (E:\Idea-project\start-ecommerce\ecommerce-admin\target\classes started by qioyng in E:\Idea-project\start-ecommerce)
+2025-10-21 09:23:38 [main] DEBUG com.ecommerce.admin.EcommerceAdminApplication - Running with Spring Boot v2.7.18, Spring v5.3.31
+2025-10-21 09:23:38 [main] INFO  com.ecommerce.admin.EcommerceAdminApplication - No active profile set, falling back to 1 default profile: "default"
+2025-10-21 09:23:39 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8081 (http)
+2025-10-21 09:23:39 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-10-21 09:23:39 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.83]
+2025-10-21 09:23:39 [main] INFO  o.a.c.c.ContainerBase.[Tomcat].[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2025-10-21 09:23:39 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 681 ms
+2025-10-21 09:23:39 [main] INFO  c.a.d.s.b.a.DruidDataSourceAutoConfigure - Init DruidDataSource
+2025-10-21 09:23:39 [main] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2025-10-21 09:23:40 [main] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerAdapter - ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2025-10-21 09:23:40 [main] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - 18 mappings in 'requestMappingHandlerMapping'
+2025-10-21 09:23:40 [main] DEBUG o.s.web.servlet.handler.SimpleUrlHandlerMapping - Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
+2025-10-21 09:23:40 [main] DEBUG o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - ControllerAdvice beans: 0 @ExceptionHandler, 1 ResponseBodyAdvice
+2025-10-21 09:23:40 [main] WARN  o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'; nested exception is org.springframework.boot.web.server.PortInUseException: Port 8081 is already in use
+2025-10-21 09:23:40 [main] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2025-10-21 09:23:40 [main] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2025-10-21 09:23:40 [main] INFO  org.apache.catalina.core.StandardService - Stopping service [Tomcat]
+2025-10-21 09:23:40 [main] INFO  o.s.b.a.l.ConditionEvaluationReportLoggingListener - 
+
+Error starting ApplicationContext. To display the conditions report re-run your application with 'debug' enabled.
+2025-10-21 09:23:40 [main] ERROR o.s.b.diagnostics.LoggingFailureAnalysisReporter - 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 8081 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 8081 or configure this application to listen on another port.
+
+2025-10-21 09:25:08 [main] INFO  com.ecommerce.admin.EcommerceAdminApplication - Starting EcommerceAdminApplication using Java 17.0.16 on DESKTOP-EQ32HBJ with PID 32352 (E:\Idea-project\start-ecommerce\ecommerce-admin\target\classes started by qioyng in E:\Idea-project\start-ecommerce)
+2025-10-21 09:25:08 [main] DEBUG com.ecommerce.admin.EcommerceAdminApplication - Running with Spring Boot v2.7.18, Spring v5.3.31
+2025-10-21 09:25:08 [main] INFO  com.ecommerce.admin.EcommerceAdminApplication - No active profile set, falling back to 1 default profile: "default"
+2025-10-21 09:25:08 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8081 (http)
+2025-10-21 09:25:08 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-10-21 09:25:08 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.83]
+2025-10-21 09:25:08 [main] INFO  o.a.c.c.ContainerBase.[Tomcat].[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2025-10-21 09:25:08 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 686 ms
+2025-10-21 09:25:08 [main] INFO  c.a.d.s.b.a.DruidDataSourceAutoConfigure - Init DruidDataSource
+2025-10-21 09:25:09 [main] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2025-10-21 09:25:09 [main] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerAdapter - ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2025-10-21 09:25:09 [main] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - 18 mappings in 'requestMappingHandlerMapping'
+2025-10-21 09:25:09 [main] DEBUG o.s.web.servlet.handler.SimpleUrlHandlerMapping - Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
+2025-10-21 09:25:09 [main] DEBUG o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - ControllerAdvice beans: 0 @ExceptionHandler, 1 ResponseBodyAdvice
+2025-10-21 09:25:09 [main] WARN  o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'; nested exception is org.springframework.boot.web.server.PortInUseException: Port 8081 is already in use
+2025-10-21 09:25:09 [main] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2025-10-21 09:25:09 [main] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2025-10-21 09:25:09 [main] INFO  org.apache.catalina.core.StandardService - Stopping service [Tomcat]
+2025-10-21 09:25:09 [main] INFO  o.s.b.a.l.ConditionEvaluationReportLoggingListener - 
+
+Error starting ApplicationContext. To display the conditions report re-run your application with 'debug' enabled.
+2025-10-21 09:25:09 [main] ERROR o.s.b.diagnostics.LoggingFailureAnalysisReporter - 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 8081 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 8081 or configure this application to listen on another port.
+
+2025-10-21 09:25:27 [main] INFO  com.ecommerce.admin.EcommerceAdminApplication - Starting EcommerceAdminApplication using Java 17.0.16 on DESKTOP-EQ32HBJ with PID 6080 (E:\Idea-project\start-ecommerce\ecommerce-admin\target\classes started by qioyng in E:\Idea-project\start-ecommerce)
+2025-10-21 09:25:27 [main] DEBUG com.ecommerce.admin.EcommerceAdminApplication - Running with Spring Boot v2.7.18, Spring v5.3.31
+2025-10-21 09:25:27 [main] INFO  com.ecommerce.admin.EcommerceAdminApplication - No active profile set, falling back to 1 default profile: "default"
+2025-10-21 09:25:28 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8090 (http)
+2025-10-21 09:25:28 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-10-21 09:25:28 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.83]
+2025-10-21 09:25:28 [main] INFO  o.a.c.c.ContainerBase.[Tomcat].[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2025-10-21 09:25:28 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 739 ms
+2025-10-21 09:25:28 [main] INFO  c.a.d.s.b.a.DruidDataSourceAutoConfigure - Init DruidDataSource
+2025-10-21 09:25:28 [main] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2025-10-21 09:25:29 [main] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerAdapter - ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2025-10-21 09:25:29 [main] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - 18 mappings in 'requestMappingHandlerMapping'
+2025-10-21 09:25:29 [main] DEBUG o.s.web.servlet.handler.SimpleUrlHandlerMapping - Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
+2025-10-21 09:25:29 [main] DEBUG o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - ControllerAdvice beans: 0 @ExceptionHandler, 1 ResponseBodyAdvice
+2025-10-21 09:25:29 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8090 (http) with context path '/api'
+2025-10-21 09:25:29 [main] INFO  com.ecommerce.admin.EcommerceAdminApplication - Started EcommerceAdminApplication in 1.975 seconds (JVM running for 2.355)
+2025-10-21 09:38:17 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2025-10-21 09:38:17 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed

@@ -1,0 +1,155 @@
+// 全局样式文件
+@import 'element-ui/lib/theme-chalk/index.css';
+
+// 自定义主题变量（通过 utils/theme.js 动态注入主色/侧边背景）
+:root {
+  --primary-color: #409eff;
+  --success-color: #52c41a;
+  --warning-color: #faad14;
+  --error-color: #f5222d;
+  --text-color: #1f2937;
+  --text-color-secondary: #6b7280;
+  --text-color-light: #9ca3af;
+  --border-color: #e5e7eb;
+  --background-color: #f5f7fa;
+  --card-bg: #ffffff;
+  --hover-bg: #f9fafb;
+}
+
+// 全局重置样式
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #000 !important;
+  background-color: var(--background-color);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  font-feature-settings: "kern" 1;
+}
+
+/* 强制所有文字为黑色，除了导航栏 */
+* {
+  color: #000 !important;
+}
+
+/* 导航栏保持主题色系 */
+.aside,
+.aside *,
+.aside .el-menu,
+.aside .el-menu-item,
+.aside .brand,
+.aside .title {
+  color: inherit !important;
+}
+
+/* 浅蓝色导航栏特殊处理 */
+.aside {
+  .el-menu .el-menu-item {
+    color: #1976d2 !important;
+    &:hover {
+      color: #0d47a1 !important;
+    }
+    &.is-active {
+      color: #0d47a1 !important;
+    }
+  }
+  .brand .title {
+    color: #1976d2 !important;
+  }
+}
+
+/* 特殊元素保持原有颜色 */
+.el-button--primary,
+.el-tag--primary,
+.el-breadcrumb__inner:hover {
+  color: inherit !important;
+}
+
+// 滚动条样式
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c9ced6;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
+
+// 工具类
+.text-center {
+  text-align: center;
+}
+
+.text-left {
+  text-align: left;
+}
+
+.text-right {
+  text-align: right;
+}
+
+.flex {
+  display: flex;
+}
+
+.flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.card {
+  background: var(--card-bg, #fff);
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+  color: var(--text-color);
+}
+
+.hero {
+  background: linear-gradient(135deg, rgba(64,158,255,.16), rgba(19,194,194,.16));
+  border: 1px solid rgba(15,23,42,.08);
+  border-radius: 12px;
+  padding: 24px;
+}
+
+.flex-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.mb-16 {
+  margin-bottom: 16px;
+}
+
+.mb-24 {
+  margin-bottom: 24px;
+}
+
+.mt-16 {
+  margin-top: 16px;
+}
+
+.mt-24 {
+  margin-top: 24px;
+}
